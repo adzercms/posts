@@ -1,6 +1,6 @@
 # adzercms/posts
 
-Publishes new records of the site in the channels of its owner in messengers and social networks
+Publishes products of the shop in your Telegram and MAX channels and in your VK community
 
 Read-only package repository: changes go to the monorepository https://github.com/adzercms/adzercms.
 
